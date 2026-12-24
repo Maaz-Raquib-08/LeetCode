@@ -105,6 +105,7 @@ leetcode solution
 | [0069-sqrtx](https://github.com/Maaz-Raquib-08/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Maaz-Raquib-08/LeetCode/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/Maaz-Raquib-08/LeetCode/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Maaz-Raquib-08/LeetCode/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/Maaz-Raquib-08/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Maaz-Raquib-08/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Maaz-Raquib-08/LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -441,4 +442,8 @@ leetcode solution
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Maaz-Raquib-08/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Maaz-Raquib-08/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
